@@ -16,7 +16,8 @@ attributes:
 
 Example
 
-The 'network' element below has 2 attributes 'name' and 'ipv4_network'
+The 'network' element below has 3 attributes 'name' and 'ipv4_network'
+and 'broadcast'
 
     <network name="intnw3" broadcast="false" ipv4_network="192.168.3.0/24" />
 
@@ -158,7 +159,19 @@ smc-api. They represent either system elements or user-defined element
 - hnames can be discovered using the 'smc-script list' command.
 - hnames can be converted to url using the 'smc-script hname' command.
 
-Example of hnames
+
+#### hname parts using indexes
+
+Sometimes, it is more convenient to use an index to reference an element
+
+For example, the default log server name contains its ip address,
+which requires change if you deploy the script on another smc.
+
+Instead you can simply say, I want to use the first log server (at index 0)
+
+    "#log_server/[0]"
+
+#### Example of hnames
 
 system element representing http service
 
