@@ -48,5 +48,5 @@ create them, update them and delete them.
 
 - [[create resource|script-commands-create]]
 - [[delete resource|script-commands-delete]]
-- [[delete resource|script-commands-delete]]
+- [[update resource|script-commands-update]]
 - [[send command to resource|script-commands-operations]]
