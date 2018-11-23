@@ -10,4 +10,7 @@ This tool uses a description language inspired from terraform
 system and user-defined elements called 'hnames' (for hierarchical
 names).
 
-Examples of hnames are: "#network/network12" or "#tcp_service/SSH"
+Examples of hnames are:
+
+ - "#network/network12"
+ - "#tcp_service/SSH"

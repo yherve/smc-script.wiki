@@ -1,1 +1,6 @@
-[[H|Home]]
+- [[Introduction|Home]]
+- [[SMC-scripts language|SMC-scripts-syntax]]
+- [[SMC script commands|script-commands]]
+- [[templating|templating]]
+- [[command-line|command-line]]
+- [[troubleshooting|troubleshooting]]
