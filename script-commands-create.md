@@ -60,7 +60,7 @@ can be expressed as:
     - first part: "#single_fw/fw1"
     - second part: "add_route"
 
-Or you can emphasize the fact that the element
+Or you can emphasize the fact that the element is part of a another element
 
     - first part: "#fw_policy/mypolicy"
     - second part: "fw_ipv6_access_rules/myrule1/add_before"
